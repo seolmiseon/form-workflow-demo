@@ -104,4 +104,4 @@ docs/                      # 아키텍처·안전 정책·Loop Engineering 설�
 
 자세한 설계는 [아키텍처](docs/ARCHITECTURE.md), [안전 정책](docs/SAFETY_POLICY.md), [실패 개선 루프](docs/LOOP_ENGINEERING.md)에서 확인할 수 있습니다.
 
-최근 설계 경험: [실행 연결과 독립 검토](docs/EXECUTION_COORDINATION.md). 비공개 런타임의 개선 기록이며, 공개 데모 기능 및 실환경 검증 완료와 구분합니다.
+최근 설계 경험: [실행 신뢰성과 모델 호출 비용 통제](docs/EXECUTION_COORDINATION.md). 비공개 런타임의 개선 기록이며, 공개 데모 기능 및 실환경 검증 완료와 구분합니다.

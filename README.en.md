@@ -98,3 +98,5 @@ The demo shows a human-in-the-loop workflow that normalizes unstructured documen
 Additional design documents are currently in Korean: [architecture](docs/ARCHITECTURE.md), [safety policy](docs/SAFETY_POLICY.md), and [failure improvement loop](docs/LOOP_ENGINEERING.md).
 
 Recent design notes: [execution wiring and independent review](docs/EXECUTION_COORDINATION.en.md). These describe private-runtime work, separately from public-demo functionality and completed live validation.
+
+Updated design account: [Execution reliability and model-call cost control](docs/EXECUTION_COORDINATION.en.md). Includes a 31-turn token-usage sample, scoped review guards and verification limits; usage is not claimed as savings.
