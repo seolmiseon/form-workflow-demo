@@ -18,7 +18,8 @@ from outbox_adapter import OutboxAdapter
 STATUS_NAME = "peer-collector-status.json"
 
 def runtime_fingerprint():
-    names=('peer_collector.py','peer_loop.py','workflow.py','workflow_continuation.py','manager.py','outbox_adapter.py','dispatch_preflight.py','batch_continuation.py','platform_completion.py','cli_runtime.py','role_routing.py','role-sessions.json','workflow_entry.py','workflow_status.py')
+    from role_routing import route_file
+    names=('peer_collector.py','peer_loop.py','workflow.py','workflow_continuation.py','manager.py','outbox_adapter.py','dispatch_preflight.py','batch_continuation.py','platform_completion.py','cli_runtime.py','role_routing.py',route_file.name,'workflow_entry.py','workflow_status.py')
     return {name: hashlib.sha256((Path(__file__).parent/name).read_bytes()).hexdigest() for name in names}
 
 
