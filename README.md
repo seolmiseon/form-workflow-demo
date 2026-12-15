@@ -105,3 +105,5 @@ docs/                      # 아키텍처·안전 정책·Loop Engineering 설�
 자세한 설계는 [아키텍처](docs/ARCHITECTURE.md), [안전 정책](docs/SAFETY_POLICY.md), [실패 개선 루프](docs/LOOP_ENGINEERING.md)에서 확인할 수 있습니다.
 
 최근 설계 경험: [실행 신뢰성과 모델 호출 비용 통제](docs/EXECUTION_COORDINATION.md). 비공개 런타임의 개선 기록이며, 공개 데모 기능 및 실환경 검증 완료와 구분합니다.
+
+12월 중앙 실행기와 회귀 테스트는 [harness](harness/README.md)에 있습니다. 역할 연결은 가상 ID로 구성했습니다. 사이트별 외부 검증기는 별도 설치 항목입니다. [후보 집합 검증 CLI](scripts/candidate_manifest.py)는 입력과 판정의 누락·중복을 검사합니다.
